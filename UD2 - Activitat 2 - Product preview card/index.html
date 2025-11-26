@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD2 - Activitat 2 - Product preview card component</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+</head>
+
+<body>
+  <main class="flex-container">
+    <!-- ********** INICIO DEL FLEX ************* -->
+
+    <!--  elemento 1 -->
+     <picture>
+      <source srcset="./img/image-product-mobile.jpg" media="(max-width: 1000px)">
+      <!-- <source srcset="./img/image-product-desktop.jpg" media="(max-width: 1400px)"> -->
+      <source srcset="./img/image-product-desktop.jpg">
+      <img class="fotoproducte"src="./img/image-product-mobile.jpg" alt="">
+    </picture>  
+
+
+    <!-- elemento 2 -->
+    <div class="contenido">
+      <p class="categoria montserrat-700">PERFUME</p>
+      <h1 class="nom fraunces-700">Gabrielle Essence Eau De Parfum</h1>
+      <p class="descripcio montserrat-500">A floral, solar and voluptuous interpretation composed by Olivier Polge,
+        Perfumer-Creator for the House of CHANEL.</p>
+
+    <div class="preus">
+      <div class="preuara fraunces-700">$149.99</div>
+      <div class="preuabans montserrat-500">$169.99</div>
+    </div>
+    
+      <button><img class="carrocompra" src="./img/icon-cart.svg" alt="">Add to Cart</button>
+    </div>
+
+    <!-- ************* FIN DEL FLEX  **************************-->
+  </main>
+</body>
+
+<script src="JS/exercici2.2.js"></script>
+
+</html>
